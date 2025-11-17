@@ -1,1 +1,2 @@
-# myntra-clone
+# first
+this is my git repository
